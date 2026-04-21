@@ -1,15 +1,10 @@
 {
   "name": "spanish-practice",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
+  "description": "Spanish tenses practice app",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "vite docs --host 0.0.0.0 --port 5173",
-    "build": "vite build docs",
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4173"
   },
   "repository": {
@@ -23,7 +18,7 @@
   "bugs": {
     "url": "https://github.com/FeyaBloom/Spanish-practice/issues"
   },
-  "homepage": "https://github.com/FeyaBloom/Spanish-practice#readme",
+  "homepage": "https://feyabloom.github.io/Spanish-practice/",
   "private": true,
   "dependencies": {
     "react": "^19.2.5",
